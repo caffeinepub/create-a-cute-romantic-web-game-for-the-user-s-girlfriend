@@ -1,0 +1,23 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no implemented methods.",
+  "feature_evidence.json": "Metadata file listing implemented features, related frontend files, components, and test IDs for fixed-personalization game updates.",
+  "frontend-file-summaries.txt": "Prewritten summaries describing the purpose of each frontend file in the project.",
+  "frontend/index.css": "Tailwind base styles and OKLCH variable theme definitions for light and dark modes.",
+  "frontend/index.html": "Root HTML file loading the React app via main.tsx.",
+  "frontend/src/App.tsx": "Main React component toggling between HomeScreen and GameScreen and managing game settings.",
+  "frontend/src/components/memory/CardTile.tsx": "Memory-game card component showing an icon when flipped and card-back image otherwise with animations.",
+  "frontend/src/components/memory/EndOfRoundDialog.tsx": "Victory dialog displaying stats and fixed 'I LOVE YOU' message with actions to restart or return home.",
+  "frontend/src/game/memoryGame.ts": "Defines card types, difficulty presets, and deck generation with shuffling.",
+  "frontend/src/hooks/useActor.ts": "Hook creating and refreshing backend actors based on Internet Identity authentication.",
+  "frontend/src/hooks/useGameTimer.ts": "Hook implementing a simple start/pause/reset game timer using setInterval.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Context and hooks for managing Internet Identity login, stored identities, and status.",
+  "frontend/src/hooks/useLocalStorage.ts": "Generic hook for reading and writing typed values to localStorage.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for future backend React Query hooks.",
+  "frontend/src/hooks/useSound.ts": "Hook managing sound-enabled state and placeholder sound playback logic.",
+  "frontend/src/index.css": "Defines Tailwind layers and extensive OKLCH-based light/dark theme variables for a romantic color palette, applying global background, text, and border styles.",
+  "frontend/src/main.tsx": "Bootstraps the React app with React Query and an Internet Identity provider, importing global styles and rendering App.",
+  "frontend/src/screens/GameScreen.tsx": "Implements the memory match gameplay loop with card logic, timer, sound toggle, pause/restart, best-time tracking, and end-of-round dialog.",
+  "frontend/src/screens/HomeScreen.tsx": "Displays the fixed welcome and dedication for Simran and provides a difficulty selector and start button to launch the game.",
+  "frontend/tailwind.config.js": "Configures Tailwind with custom OKLCH-based colors, typography, animations, and container settings for the romantic theme.",
+  "project_state.json": "Stores the project’s current state, requirements, features, and notes for the romantic memory-match game with fixed personalization."
+}

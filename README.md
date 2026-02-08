@@ -1,2 +1,3 @@
-# create-a-cute-romantic-web-game-for-the-user-s-girlfriend
-Exported from Caffeine project: Create a cute, romantic web game for the user's girlfriend
+## 
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

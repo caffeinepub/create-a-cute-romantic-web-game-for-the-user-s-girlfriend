@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.75rem;
+        
+        /* Warm romantic palette - light mode */
+        --background: 0.99 0.01 30;
+        --foreground: 0.2 0.02 30;
+        --card: 1 0.01 30;
+        --card-foreground: 0.2 0.02 30;
+        --popover: 1 0.01 30;
+        --popover-foreground: 0.2 0.02 30;
+        
+        /* Primary: Rose/Pink */
+        --primary: 0.58 0.18 10;
+        --primary-foreground: 0.99 0.01 30;
+        
+        /* Secondary: Soft coral */
+        --secondary: 0.95 0.03 30;
+        --secondary-foreground: 0.3 0.05 30;
+        
+        /* Muted: Light rose */
+        --muted: 0.96 0.02 30;
+        --muted-foreground: 0.5 0.03 30;
+        
+        /* Accent: Warm pink */
+        --accent: 0.92 0.05 350;
+        --accent-foreground: 0.3 0.05 350;
+        
+        /* Destructive: Soft red */
+        --destructive: 0.55 0.22 20;
+        --destructive-foreground: 0.99 0.01 20;
+        
+        /* Borders and inputs */
+        --border: 0.9 0.02 30;
+        --input: 0.9 0.02 30;
+        --ring: 0.58 0.18 10;
+        
+        /* Charts */
+        --chart-1: 0.58 0.18 10;
+        --chart-2: 0.65 0.15 30;
+        --chart-3: 0.7 0.12 50;
+        --chart-4: 0.75 0.1 350;
+        --chart-5: 0.8 0.08 340;
+    }
+
+    .dark {
+        /* Dark mode - warm romantic tones */
+        --background: 0.15 0.02 30;
+        --foreground: 0.95 0.01 30;
+        --card: 0.2 0.02 30;
+        --card-foreground: 0.95 0.01 30;
+        --popover: 0.18 0.02 30;
+        --popover-foreground: 0.95 0.01 30;
+        
+        /* Primary: Bright rose */
+        --primary: 0.75 0.15 10;
+        --primary-foreground: 0.15 0.02 10;
+        
+        /* Secondary: Dark coral */
+        --secondary: 0.25 0.03 30;
+        --secondary-foreground: 0.95 0.01 30;
+        
+        /* Muted: Dark rose */
+        --muted: 0.25 0.02 30;
+        --muted-foreground: 0.65 0.02 30;
+        
+        /* Accent: Warm pink */
+        --accent: 0.35 0.05 350;
+        --accent-foreground: 0.95 0.01 350;
+        
+        /* Destructive: Bright red */
+        --destructive: 0.65 0.2 20;
+        --destructive-foreground: 0.15 0.02 20;
+        
+        /* Borders and inputs */
+        --border: 0.3 0.02 30;
+        --input: 0.3 0.02 30;
+        --ring: 0.65 0.15 10;
+        
+        /* Charts */
+        --chart-1: 0.65 0.18 350;
+        --chart-2: 0.7 0.15 30;
+        --chart-3: 0.75 0.12 50;
+        --chart-4: 0.8 0.1 340;
+        --chart-5: 0.85 0.08 330;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+}

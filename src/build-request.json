@@ -1,0 +1,74 @@
+{
+  "kind": "build_request",
+  "title": "Replace personalization form with fixed welcome for Simran and fixed message",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "text": "Update the Home screen to stop asking for a name and dedication. Instead, display the fixed text \"WELCOME SIMRAN\" and \"I LOVE YOU\" on the Home screen, while still allowing the user to choose difficulty and start the game.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "INSTEAD OF ASKING NAME ADD WELCOME SIMRAN AND FOR MESSAGE DIPLAY I LOVE YOU"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Home screen no longer renders the \"Her Name\" input field or the \"Your Dedication\" input field.",
+        "Home screen visibly displays \"WELCOME SIMRAN\" and \"I LOVE YOU\" as static text (not editable).",
+        "Difficulty selection remains available and still affects the game grid size.",
+        "Clicking \"Start Game\" starts gameplay successfully without validation errors related to name/dedication."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Ensure the game UI uses the fixed personalization values: set the in-game recipient name to \"Simran\" and the displayed dedication/message to \"I LOVE YOU\" (no user input).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "INSTEAD OF ASKING NAME ADD WELCOME SIMRAN AND FOR MESSAGE DIPLAY I LOVE YOU"
+        ]
+      },
+      "acceptanceCriteria": [
+        "During gameplay, the header that currently shows \"For {settings.girlfriendName}\" renders as \"For Simran\".",
+        "During gameplay, the dedication line that currently shows settings.dedication renders as \"I LOVE YOU\".",
+        "No UI remains that allows changing these values via user input."
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Update the end-of-round/victory dialog so that the displayed message is the fixed text \"I LOVE YOU\" instead of a randomized message that includes the player's name.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "...FOR MESSAGE DIPLAY I LOVE YOU"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Completing a round shows the end-of-round dialog message text as exactly \"I LOVE YOU\".",
+        "The end-of-round dialog no longer uses randomized sweet messages referencing the name."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit files in frontend/src/components/ui or any frontend immutablePaths listed in SYSTEM_CONTEXT.",
+    "Keep the backend as-is unless strictly required (no new backend requirements are introduced for this change).",
+    "Use English for all user-facing text."
+  ],
+  "nonGoals": [
+    "Adding new backend personalization storage or Internet Identity features.",
+    "Adding new screens or story progression beyond changing the displayed fixed texts."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

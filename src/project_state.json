@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Build a simple, fun web game with a React frontend (optional Motoko backend), customized to show a fixed welcome for Simran and display the message \"I LOVE YOU\" instead of asking for name/message input.",
+  "architectural_notes": [
+    "Target a web-based game with a React frontend; use a Motoko backend only if needed.",
+    "Remove/disable the personalization input UI; use hardcoded strings \"WELCOME SIMRAN\" and \"I LOVE YOU\" for the welcome and message display."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-build-a-simple-fun-romantic-single-player-web-game-suitable-for-the-user-s-girlfriend-a-memory-match-card-game-with-a-short-story-like-progression-e-g-each-completed-round-reveals-a-sweet-message",
+      "title": "Build a simple, fun, romantic single-player web game suitable for the user’s girlfriend: a “Memory Match” card game with a short story-like progression (e.g., each completed round reveals a sweet message).",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-personalize-step-on-the-home-screen-allowing-the-user-to-enter-girlfriend-s-name-a-short-custom-dedication-1-120-chars-and-optionally-choose-a-difficulty-easy-medium-hard-that-changes-grid-size",
+      "title": "Add a “Personalize” step on the home screen allowing the user to enter: girlfriend’s name, a short custom dedication (1–120 chars), and optionally choose a difficulty (Easy/Medium/Hard) that changes grid size.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-gameplay-ux-details-move-counter-timer-best-time-per-difficulty-stored-locally-in-the-browser-a-pause-button-and-a-sound-music-toggle-sound-can-be-minimal-and-optional",
+      "title": "Implement gameplay UX details: move counter, timer, best time per difficulty stored locally in the browser, a pause button, and a sound/music toggle (sound can be minimal and optional).",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-and-apply-a-cohesive-visual-theme-for-the-entire-app-colors-typography-spacing-components-with-a-distinct-romantic-style-avoid-default-unstyled-ui-do-not-use-a-blue-purple-theme",
+      "title": "Create and apply a cohesive visual theme for the entire app (colors, typography, spacing, components) with a distinct romantic style (avoid default/unstyled UI). Do not use a blue & purple theme.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-static-generated-artwork-assets-and-use-them-in-the-ui-background-and-card-back-place-generated-images-in-frontend-public-assets-generated-and-reference-them-directly-from-the-frontend",
+      "title": "Add static generated artwork assets and use them in the UI (background and card-back). Place generated images in frontend/public/assets/generated and reference them directly from the frontend.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-home-screen-to-stop-asking-for-a-name-and-dedication-instead-display-the-fixed-text-welcome-simran-and-i-love-you-on-the-home-screen-while-still-allowing-the-user-to-choose-difficulty-and-start-the-game",
+      "title": "Update the Home screen to stop asking for a name and dedication. Instead, display the fixed text \"WELCOME SIMRAN\" and \"I LOVE YOU\" on the Home screen, while still allowing the user to choose difficulty and start the game.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-game-ui-uses-the-fixed-personalization-values-set-the-in-game-recipient-name-to-simran-and-the-displayed-dedication-message-to-i-love-you-no-user-input",
+      "title": "Ensure the game UI uses the fixed personalization values: set the in-game recipient name to \"Simran\" and the displayed dedication/message to \"I LOVE YOU\" (no user input).",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-end-of-round-victory-dialog-so-that-the-displayed-message-is-the-fixed-text-i-love-you-instead-of-a-randomized-message-that-includes-the-player-s-name",
+      "title": "Update the end-of-round/victory dialog so that the displayed message is the fixed text \"I LOVE YOU\" instead of a randomized message that includes the player's name.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a simple, fun web game for the user's girlfriend",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Replace the name/message input with fixed text: show \"WELCOME SIMRAN\" and display \"I LOVE YOU\" in the message/story reveal.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "projectName": "Create a cute, romantic web game for the user's girlfriend",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

@@ -1,0 +1,14 @@
+{
+  "frontend/src/App.tsx": "Main app component managing game state (settings, playing status) and rendering either HomeScreen or GameScreen with a romantic gradient background overlay.",
+  "frontend/src/screens/HomeScreen.tsx": "Home screen displaying static \"WELCOME SIMRAN\" and \"I LOVE YOU\" text with difficulty selection and start game button that passes fixed personalization values.",
+  "frontend/src/screens/GameScreen.tsx": "Main gameplay screen displaying memory card grid with fixed header showing \"For Simran\" and dedication \"I LOVE YOU\", managing game logic with timer and best time tracking.",
+  "frontend/src/components/memory/CardTile.tsx": "Individual card component displaying either the card-back image (face-down) or an icon (face-up) with hover effects and match animations.",
+  "frontend/src/components/memory/EndOfRoundDialog.tsx": "Victory dialog showing fixed \"I LOVE YOU\" message, game stats, best time indicator, and options to play again or return home.",
+  "frontend/src/game/memoryGame.ts": "Game logic utilities for generating shuffled card decks based on difficulty level and managing difficulty configurations.",
+  "frontend/src/hooks/useGameTimer.ts": "Custom hook managing game timer with start, pause, resume, and reset functionality using setInterval.",
+  "frontend/src/hooks/useSound.ts": "Custom hook providing sound toggle state and placeholder sound playback function (defaults to off).",
+  "frontend/src/hooks/useLocalStorage.ts": "Custom hook for typed localStorage read/write operations with error handling and JSON serialization.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for React Query hooks (empty as game is frontend-only).",
+  "frontend/src/index.css": "Global styles with warm romantic OKLCH color palette (rose, pink, coral tones) for both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration with extended color tokens, custom shadows, and Inter font family for the romantic theme."
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-08T17:03:27.430Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 3,
+    "implemented": 3,
+    "items": [
+      {
+        "id": "REQ-6",
+        "summary": "Update the Home screen to stop asking for a name and dedication. Instead, display the fixed text \"WELCOME SIMRAN\" and \"I LOVE YOU\" on the Home screen, while still allowing the user to choose difficulty and start the game.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/screens/HomeScreen.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/screens/HomeScreen.tsx"
+        ]
+      },
+      {
+        "id": "REQ-7",
+        "summary": "Ensure the game UI uses the fixed personalization values: set the in-game recipient name to \"Simran\" and the displayed dedication/message to \"I LOVE YOU\" (no user input).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/screens/GameScreen.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/screens/GameScreen.tsx"
+        ]
+      },
+      {
+        "id": "REQ-8",
+        "summary": "Update the end-of-round/victory dialog so that the displayed message is the fixed text \"I LOVE YOU\" instead of a randomized message that includes the player's name.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/memory/EndOfRoundDialog.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/memory/EndOfRoundDialog.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/components/memory/EndOfRoundDialog.tsx",
+    "frontend/src/screens/GameScreen.tsx",
+    "frontend/src/screens/HomeScreen.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

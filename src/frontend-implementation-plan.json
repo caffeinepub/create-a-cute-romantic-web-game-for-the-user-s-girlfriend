@@ -1,0 +1,55 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Fixed welcome text for Simran and fixed dedication across Home, Game, and Victory UI",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "summary": "Replace Home screen personalization inputs with static \"WELCOME SIMRAN\" and \"I LOVE YOU\" while keeping difficulty selection and start flow.",
+      "acceptanceCriteria": [
+        "Home screen no longer renders the \"Her Name\" input field or the \"Your Dedication\" input field.",
+        "Home screen visibly displays \"WELCOME SIMRAN\" and \"I LOVE YOU\" as static text (not editable).",
+        "Difficulty selection remains available and still affects the game grid size.",
+        "Clicking \"Start Game\" starts gameplay successfully without validation errors related to name/dedication."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/screens/HomeScreen.tsx",
+          "operation": "modify",
+          "description": "Remove name/dedication state, inputs, and validation; render static text \"WELCOME SIMRAN\" and \"I LOVE YOU\" on the Home screen; keep difficulty selection unchanged; update Start Game handler to always call onStartGame with fixed values (girlfriendName: \"Simran\", dedication: \"I LOVE YOU\") plus selected difficulty."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Ensure gameplay UI always displays recipient as Simran and dedication as \"I LOVE YOU\" with no user-editable controls.",
+      "acceptanceCriteria": [
+        "During gameplay, the header that currently shows \"For {settings.girlfriendName}\" renders as \"For Simran\".",
+        "During gameplay, the dedication line that currently shows settings.dedication renders as \"I LOVE YOU\".",
+        "No UI remains that allows changing these values via user input."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/screens/GameScreen.tsx",
+          "operation": "modify",
+          "description": "Update the gameplay header and dedication display to use fixed strings (\"Simran\" and \"I LOVE YOU\") rather than user-provided settings; ensure any props passed to EndOfRoundDialog align with fixed personalization usage; keep difficulty-driven deck generation and grid sizing behavior unchanged."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Replace randomized victory dialog message with fixed text \"I LOVE YOU\".",
+      "acceptanceCriteria": [
+        "Completing a round shows the end-of-round dialog message text as exactly \"I LOVE YOU\".",
+        "The end-of-round dialog no longer uses randomized sweet messages referencing the name."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/memory/EndOfRoundDialog.tsx",
+          "operation": "modify",
+          "description": "Remove the randomized sweet-message list and selection; render the dialog message as the exact fixed string \"I LOVE YOU\"; remove/ignore the girlfriendName dependency so the dialog no longer references the player's name."
+        }
+      ]
+    }
+  ]
+}

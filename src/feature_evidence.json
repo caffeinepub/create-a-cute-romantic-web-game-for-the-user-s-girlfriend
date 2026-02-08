@@ -1,0 +1,59 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-home-screen-to-stop-asking-for-a-name-and-dedication-instead-display-the-fixed-text-welcome-simran-and-i-love-you-on-the-home-screen-while-still-allowing-the-user-to-choose-difficulty-and-start-the-game",
+      "featureTitle": "Update the Home screen to stop asking for a name and dedication. Instead, display the fixed text \"WELCOME SIMRAN\" and \"I LOVE YOU\" on the Home screen, while still allowing the user to choose difficulty and start the game.",
+      "files": [
+        "frontend/src/screens/HomeScreen.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-ensure-the-game-ui-uses-the-fixed-personalization-values-set-the-in-game-recipient-name-to-simran-and-the-displayed-dedication-message-to-i-love-you-no-user-input",
+      "featureTitle": "Ensure the game UI uses the fixed personalization values: set the in-game recipient name to \"Simran\" and the displayed dedication/message to \"I LOVE YOU\" (no user input).",
+      "files": [
+        "frontend/src/screens/GameScreen.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-the-end-of-round-victory-dialog-so-that-the-displayed-message-is-the-fixed-text-i-love-you-instead-of-a-randomized-message-that-includes-the-player-s-name",
+      "featureTitle": "Update the end-of-round/victory dialog so that the displayed message is the fixed text \"I LOVE YOU\" instead of a randomized message that includes the player's name.",
+      "files": [
+        "frontend/src/components/memory/EndOfRoundDialog.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
